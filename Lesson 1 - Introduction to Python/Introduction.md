@@ -5,6 +5,16 @@ Designed by Guido van Rossum, Python is a popular open source programming langua
 Before you head forward, it is important to note that there are two major Python versions- Python 2 and Python 3. Both the versions have significant differences. 
 
 
+## Video Links:
+
+The following videos can help you get started with Python:
+
+*   [Learn Python - Full Course for Beginners (freeCodeCamp)](https://www.youtube.com/watch?v=rfscVS0vtbw)
+*   [Python for Beginners - Full Course (freeCodeCamp)](https://www.youtube.com/watch?v=eWRfhZUzrAc)
+*   [Python Full Course for Beginners (Programming with Mosh)](https://www.youtube.com/watch?v=_uQrJ0TkZlc)
+*   [Python for Beginners - Learn Coding with Python in 1 Hour (Programming with Mosh)](https://www.youtube.com/watch?v=kqtD5dpn9C8)
+
+
 ## Why Learn Python:
 
 

@@ -7,6 +7,16 @@ The course plan is as shown in the repository. There are four lessons which gove
 For the Tasks study in depth about the problem statements, conduct online research about various available modules and then start coding. Coding solutions have been provided in the resources folder. 
 
 
+## Video Links:
+
+The following videos can help you get started with Python:
+
+*   [Learn Python - Full Course for Beginners (freeCodeCamp)](https://www.youtube.com/watch?v=rfscVS0vtbw)
+*   [Python for Beginners - Full Course (freeCodeCamp)](https://www.youtube.com/watch?v=eWRfhZUzrAc)
+*   [Python Full Course for Beginners (Programming with Mosh)](https://www.youtube.com/watch?v=_uQrJ0TkZlc)
+*   [Python for Beginners - Learn Coding with Python in 1 Hour (Programming with Mosh)](https://www.youtube.com/watch?v=kqtD5dpn9C8)
+
+
 ## Course Breakdown:
 
 
